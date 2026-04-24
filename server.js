@@ -26,7 +26,7 @@ function parseInput(data) {
 
     // Basic format check
     if (!VALID_EDGE_RE.test(entry)) {
-      invalidEntries.push(raw.trim() === raw ? raw : raw); // preserve original for display
+      invalidEntries.push(raw); // preserve original for display
       continue;
     }
 
